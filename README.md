@@ -65,8 +65,7 @@ Upstream © its respective contributors under MIT (harvested MIT/Apache-2.0/BSD 
 ## Benchmarks
 
 Measured by the Anticloud assurance suite. Every value below is read from this
-project's `BENCH.json`, produced by a real run — the SHA3-256 of that file is
-`d0cb32744b263f3cca2fb6d6179b7fbe9d2ad427894d0db568ea8c1315b1fa0f`.
+project's `BENCH.json`, produced by a real run — the SHA3-256 of `BENCH.json`: `67b76d350583ed384cc9115fae364f743bf405368674860b16e881708db47f1c`.
 
 | Framework | Controls | Evidence | Coverage | Result |
 |---|---|---|---|---|
